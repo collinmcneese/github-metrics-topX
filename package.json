@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "cspell": "^10.5.1",
+    "cspell": "^10.5.2",
     "eslint": "^10.15.0",
     "generate-license-file": "^4.2.5"
   }
